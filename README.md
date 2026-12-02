@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Mohammad 👋
 
-<!--
-**mohammad09khaled/mohammad09khaled** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering graduate focused on **AI agents, automation, and data analysis**.
+I like turning slow, repetitive work into simple automated workflows.
 
-Here are some ideas to get you started:
+### 🔭 Currently learning
+- Python (100 Days of Code)
+- SQL & Power BI
+- Spanish 🇪🇸 (A2)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎯 Next
+- Workflow automation with n8n & APIs
+- AI agents with LLMs (tool calling, RAG)
+
+### 🛠️ Tools
+Python · pandas · Git · Jira
+
+### 🌍 Languages
+Arabic (native) · English (fluent) · Spanish (learning)
+
+📫 [LinkedIn](https://www.linkedin.com/in/mohammad-khaled-5airi/)
